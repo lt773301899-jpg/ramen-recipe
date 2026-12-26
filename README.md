@@ -8,13 +8,15 @@ One sentence, 200 characters or fewer, that gives a complete ramen recipe someon
 
 ## The recipe
 
-Whisk miso tare into chicken stock with garlic and ginger, simmer 15 minutes, cook fresh ramen 2 minutes, top with a 6.5-minute egg, torched chashu and scallions, and finish with black garlic oil.
+Simmer chicken stock with garlic and ginger for 15 minutes, whisk in miso tare, cook fresh ramen 2 minutes, top with a 6.5-minute egg, torched chashu and scallions, and finish with black garlic oil.
 
 ## Run it
 
 ```sh
 python3 main.py
 ```
+
+This writes the recipe to `/output/entry.txt` and prints it.
 
 ---
 
